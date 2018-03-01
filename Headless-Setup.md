@@ -12,7 +12,8 @@ Step 1: Create an empty file. You can use Notepad on Windows or TextEdit to do s
 
 Step 2: Create another file name wpa_supplicant.conf . This time you need to write a few lines of text for this file. For this file, you need to use the FULL VERSION of wpa_supplicant.conf. Meaning you must have the 3 lines of data namely country, ctrl_interface and update_config
 
-`country=US
+```
+country=US
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
 
@@ -21,4 +22,5 @@ network={
     scan_ssid=1
     psk="your_real_password"
     key_mgmt=WPA-PSK
-}`
+}
+```
